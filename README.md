@@ -1,5 +1,5 @@
 # 🎱 Magic 8-Ball
-  A simple CLI application that simulates a 8 Magic Ball.
+  A simple CLI application that simulates a Magic 8 Ball.
 
 # About
   This project was originally based on a course exercise.

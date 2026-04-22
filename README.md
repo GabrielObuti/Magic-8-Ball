@@ -14,11 +14,22 @@
 - Improved interaction
 
 # How to Run
+1. Clone the repository:
 
-  ```
-  python main.py
-  ```
-
+   ```
+   git clone https://github.com/GabrielObuti/Magic-8-Ball
+   
+   cd Magic-8-Ball
+   ```
+   
+3. Install dependencies:
+   ```
+   pip install -r requirements.txt
+   ```
+4. Run the program
+   ```
+   python main.py
+   ```
 # What I Learned
 - Basic Python logic
 - Working with random values
